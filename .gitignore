@@ -1,0 +1,30 @@
+# CMake / MSVC
+build/
+out/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.vcxproj.user
+.vs/
+*.opensdf
+*.sdf
+*.suo
+x64/
+Release/
+Debug/
+*.obj
+*.pdb
+*.ilk
+# Node
+node_modules/
+frontend/dist/
+overlay/dist/
+
+# Rust / Tauri
+overlay/src-tauri/target/
+
+# Logs / OS
+*.log
+.DS_Store
+Thumbs.db
